@@ -1,11 +1,11 @@
 /*
 
- This is the source code of exteraGram for Android.
+ This is the source code of HordaGram for Android.
 
  We do not and cannot prevent the use of our code,
  but be respectful and credit the original author.
 
- Copyright @exteraGram, 2022-2026
+ Copyright @HordaGram, 2022-2026
 
  Licensed under the GNU GPL v. 3 or later, with the additional terms
  in ADDITIONAL_TERMS.md at the root of the repository.
@@ -83,7 +83,7 @@ class DebugActivity : BasePreferencesActivity() {
             .setChecked(debugCameraMetrics))
         items.add(UItem.asCheck(DebugItem.FORCE_COMPACT_SAVED_MUSIC.getId(), "Compact Saved Music view")
             .setChecked(forceCompactSavedMusic))
-        items.add(UItem.asCheck(DebugItem.DISABLE_API_REQUESTS.getId(), "Disable exteraGram API requests")
+        items.add(UItem.asCheck(DebugItem.DISABLE_API_REQUESTS.getId(), "Disable HordaGram API requests")
             .setChecked(disableApiRequests))
         items.add(UItem.asCheck(DebugItem.DISABLE_CHAT_FADE_WALLPAPER_BLEND.getId(), "Disable chat fade wallpaper blend")
             .setChecked(disableChatFadeWallpaperBlend))

@@ -18771,13 +18771,13 @@ public class MessagesController extends BaseController implements NotificationCe
         for (int c = 0, size3 = updates.size(); c < size3; c++) {
             TLRPC.Update baseUpdate = updates.get(c);
 
-            // exteraGram
+            // HordaGram
             TLRPC.Update hookedUpdate = hooks.executeUpdateHook(baseUpdate.getClass().getSimpleName(), currentAccount, baseUpdate);
             if (hookedUpdate == null) {
                 continue;
             }
             baseUpdate = hookedUpdate;
-            // exteraGram
+            // HordaGram
 
             if (BuildVars.LOGS_ENABLED && baseUpdate != null) {
                 FileLog.d("process update " + baseUpdate.getClass().getSimpleName());

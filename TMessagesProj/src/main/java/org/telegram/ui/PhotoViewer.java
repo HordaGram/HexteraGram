@@ -4790,7 +4790,7 @@ public class PhotoViewer implements NotificationCenter.NotificationCenterDelegat
                     }
                 }
                 if (myMsg != null) {
-                    // exteraGram: dont stop video if reaction is set
+                    // HordaGram: dont stop video if reaction is set
                     var contentUnchanged = false;
 
                     var photoMyMsg = MessageObject.getPhoto(myMsg.messageOwner);
@@ -16889,7 +16889,7 @@ public class PhotoViewer implements NotificationCenter.NotificationCenterDelegat
             currentFileLocationVideo = imagesArrLocationsVideo.get(index);
             menuItem.setSubItemShown(gallery_menu_create_sticker, false);
 
-            // exteraGram: update gallery button arrow
+            // HordaGram: update gallery button arrow
             updateQualityItems();
         } else if (!imagesArrLocals.isEmpty()) {
             if (index < 0 || index >= imagesArrLocals.size()) {
@@ -19449,7 +19449,7 @@ public class PhotoViewer implements NotificationCenter.NotificationCenterDelegat
             return;
         }
 
-        // exteraGram: fix emoji keyboard appear
+        // HordaGram: fix emoji keyboard appear
         if (captionEdit != null && captionEdit.editText != null) {
             captionEdit.editText.hidePopup(false);
         }

@@ -5776,7 +5776,7 @@ public class ProfileActivity extends BaseFragment implements NotificationCenter.
         frameLayout.addView(starFgItem, LayoutHelper.createFrame(20, 20, Gravity.TOP | Gravity.LEFT));
         updateStar();
 
-        updateStar(); // exteraGram: fix icon star in topics
+        updateStar(); // HordaGram: fix icon star in topics
         showAvatarProgress(false, false);
 
         if (avatarsViewPager != null) {

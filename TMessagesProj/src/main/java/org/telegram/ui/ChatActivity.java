@@ -4688,7 +4688,7 @@ public class ChatActivity extends BaseFragment implements
 
         if (chatMode == 0 && (threadMessageId == 0 || isTopic) && !UserObject.isReplyUser(currentUser) && !isReport()) {
             TLRPC.UserFull userFull = null;
-            if (currentUser != null && false) { // exteraGram: hide call button
+            if (currentUser != null && false) { // HordaGram: hide call button
                 audioCallIconItem = menu.lazilyAddItem(call, R.drawable.call, themeDelegate);
                 audioCallIconItem.setContentDescription(LocaleController.getString(R.string.Call));
                 userFull = getMessagesController().getUserFull(currentUser.id);
@@ -24932,7 +24932,7 @@ public class ChatActivity extends BaseFragment implements
                     TLRPC.MessageFwdHeader fwdHeader = obj.messageOwner.fwd_from;
                     obj.messageOwner = newMsgObj;
 
-                    // exteraGram: don't overwrite fwdHeader with local one
+                    // HordaGram: don't overwrite fwdHeader with local one
 
 //                    if (fwdHeader != null && newMsgObj.fwd_from != null && !TextUtils.isEmpty(newMsgObj.fwd_from.from_name)) {
 //                        obj.messageOwner.fwd_from = fwdHeader;
@@ -26519,7 +26519,7 @@ public class ChatActivity extends BaseFragment implements
                     }
                 }
                 if (headerItem != null) {
-                    showAudioCallAsIcon = false; // exteraGram: hide call button
+                    showAudioCallAsIcon = false; // HordaGram: hide call button
                     if (userInfo.phone_calls_available) {
                         if (showAudioCallAsIcon) {
                             if (audioCallIconItem != null) {

@@ -1,11 +1,11 @@
 /*
 
- This is the source code of exteraGram for Android.
+ This is the source code of HordaGram for Android.
 
  We do not and cannot prevent the use of our code,
  but be respectful and credit the original author.
 
- Copyright @exteraGram, 2022-2026
+ Copyright @HordaGram, 2022-2026
 
  Licensed under the GNU GPL v. 3 or later, with the additional terms
  in ADDITIONAL_TERMS.md at the root of the repository.
@@ -239,7 +239,7 @@ public final class CustomPillFetcher {
         }
         Request.Builder builder = new Request.Builder()
                 .url(url)
-                .header("User-Agent", "exteraGram/" + BuildVars.BUILD_VERSION_STRING + " (Android; Custom Pill)")
+                .header("User-Agent", "HordaGram/" + BuildVars.BUILD_VERSION_STRING + " (Android; Custom Pill)")
                 .header("Accept", "application/json, text/plain, */*");
         for (CustomPillSpec.Header header : spec.headers) {
             if (!CustomPillSpec.isValidHeaderName(header.name)) {

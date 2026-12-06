@@ -1,11 +1,11 @@
 /*
 
- This is the source code of exteraGram for Android.
+ This is the source code of HordaGram for Android.
 
  We do not and cannot prevent the use of our code,
  but be respectful and credit the original author.
 
- Copyright @exteraGram, 2022-2026
+ Copyright @HordaGram, 2022-2026
 
  Licensed under the GNU GPL v. 3 or later, with the additional terms
  in ADDITIONAL_TERMS.md at the root of the repository.
@@ -50,7 +50,7 @@ public final class YandexCanvasRepository {
     private static final String SEARCH_URL = "https://api.music.yandex.net/search";
     private static final String CLIENT_ID = SealedString.open("okHqhdCEJ2hLqOjsSTcZ_DBxUmZx6vZq2ucfkClTaOlbMA8zzL5dOw");
     private static final String CLIENT_SECRET = SealedString.open("qZBb82F9gU_ot9AomuVrkLfLto0rXl3kztHufEYv71NAm8HsA_g5TA");
-    private static final String DEVICE_NAME = "exteraGram";
+    private static final String DEVICE_NAME = "HordaGram";
     private static final String USER_AGENT = "Yandex-Music-API";
     private static final String MUSIC_CLIENT = "YandexMusicAndroid/24023621";
     private static final String PENDING_ERROR = "authorization_pending";

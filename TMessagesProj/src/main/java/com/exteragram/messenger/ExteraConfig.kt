@@ -1,11 +1,11 @@
 /*
 
- This is the source code of exteraGram for Android.
+ This is the source code of HordaGram for Android.
 
  We do not and cannot prevent the use of our code,
  but be respectful and credit the original author.
 
- Copyright @exteraGram, 2022-2026
+ Copyright @HordaGram, 2022-2026
 
  Licensed under the GNU GPL v. 3 or later, with the additional terms
  in ADDITIONAL_TERMS.md at the root of the repository.
@@ -58,7 +58,7 @@ import kotlin.math.sqrt
 
 val GSON: Gson = Gson()
 
-const val PLACEHOLDERS = "exteraGramPlaceholders"
+const val PLACEHOLDERS = "HordaGramPlaceholders"
 
 private const val DEFAULT_BOT_ID = 8083294286L
 private const val DEFAULT_BOT_NAME = "exteraAuthBot"
@@ -230,7 +230,7 @@ fun setProxyDisabledOn(condition: ProxyDisableCondition, disable: Boolean) {
     doNotUseProxy = if (disable) doNotUseProxy or condition.flag else doNotUseProxy and condition.flag.inv()
 }
 
-var customSavePath by StringPref("exteraGram")
+var customSavePath by StringPref("HordaGram")
 
 var doNotMarkAsNew = ArrayList<String>()
 var newFeaturesShowedAt = HashMap<String, Long>()
@@ -242,7 +242,7 @@ var editingIconPackId by NullableStringPref(null)
 // Appearance
 var avatarCorners by FloatPref(28.0f)
 var singleCornerRadius by BooleanPref(false)
-var dividerStyle by EnumPref(DividerStyle.LINE)
+var dividerStyle by EnumPref(DividerStyle.SEGMENTS)
 var forceSnow by BooleanPref(false)
 var hideActionBarStatus by BooleanPref(false)
 var centerTitle by BooleanPref(false)
@@ -266,11 +266,11 @@ var sectionsSeparatedHeaders: Boolean
 var newLoadingStyle by BooleanPref(true)
 var newSliderStyle by BooleanPref(true)
 var newSwitchStyle by BooleanPref(true)
-var newChatHeaderStyle by BooleanPref(false)
-var newNavigationBarStyle by BooleanPref(false)
+var newChatHeaderStyle by BooleanPref(true)
+var newNavigationBarStyle by BooleanPref(true)
 var newFabStyle by BooleanPref(false)
-var newProfileActionsStyle by BooleanPref(false)
-var newPlayerStyle by BooleanPref(false)
+var newProfileActionsStyle by BooleanPref(true)
+var newPlayerStyle by BooleanPref(true)
 var playerCoverColors by BooleanPref(false)
 var playerMiniCoverColors by BooleanPref(false)
 var lyricsOnline by BooleanPref(false)

@@ -67,7 +67,7 @@ public class UItem extends AdapterWithDiffUtils.Item {
     public Object object;
     public Object object2;
 
-    // exteraGram
+    // HordaGram
     public SettingItem settingItem;
     public boolean drawLine = true;
     public int checkBoxIconResId;

@@ -2458,10 +2458,10 @@ public class Theme {
     public static TextPaint chat_contextResult_descriptionTextPaint;
     public static TextPaint chat_msgCodeBgPaint;
 
-    // exteraGram
+    // HordaGram
     public static Drawable chat_pencilIconDrawable;
     public static Drawable chat_channelIconDrawable;
-    // exteraGram
+    // HordaGram
 
     public static Drawable chat_msgNoSoundDrawable;
     public static Drawable chat_composeShadowDrawable;
@@ -8504,10 +8504,10 @@ public class Theme {
                 chat_psaHelpDrawable[a] = resources.getDrawable(R.drawable.msg_psa).mutate();
             }
 
-            // exteraGram
+            // HordaGram
             chat_pencilIconDrawable = resources.getDrawable(R.drawable.pencil).mutate();
             chat_channelIconDrawable = resources.getDrawable(R.drawable.channel).mutate();
-            // exteraGram
+            // HordaGram
 
             calllog_msgCallUpRedDrawable = resources.getDrawable(R.drawable.mini_call_out_16).mutate();
             calllog_msgCallUpGreenDrawable = resources.getDrawable(R.drawable.mini_call_out_16).mutate();

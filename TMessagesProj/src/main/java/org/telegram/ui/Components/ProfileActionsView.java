@@ -305,7 +305,7 @@ public class ProfileActionsView extends View {
         );
         shaderPaint.setShader(radialGradient);
     }
-    // exteraGram: reduce StaticLayout initializations
+    // HordaGram: reduce StaticLayout initializations
     private void measureActions() {
         if (getMeasuredWidth() <= 0 || activeCount <= 0 || material3) {
             return;

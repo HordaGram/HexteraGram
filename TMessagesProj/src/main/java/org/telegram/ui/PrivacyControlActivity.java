@@ -1687,7 +1687,7 @@ public class PrivacyControlActivity extends BaseFragment implements Notification
     }
 
     private void setMessageText() {
-        // exteraGram: fix inverted forward header
+        // HordaGram: fix inverted forward header
         if (messageCell != null) {
             messageCell.messageObject.messageOwner.fwd_from.from_id = new TLRPC.TL_peerUser();
             if (currentType == TYPE_EVERYBODY) {

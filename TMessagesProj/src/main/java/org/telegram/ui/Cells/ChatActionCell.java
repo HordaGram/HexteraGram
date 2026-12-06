@@ -2096,7 +2096,7 @@ public class ChatActionCell extends BaseCell implements DownloadController.FileD
                 if (giftPremiumReleasedText != null) {
                     backgroundRectHeight += dp(15);
                 }
-                // exteraGram: fix action message button padding
+                // HordaGram: fix action message button padding
                 if (giftPremiumTitleLayout != null) {
                     backgroundRectHeight += giftPremiumTitleLayout.getHeight() + dp(4);
                 }

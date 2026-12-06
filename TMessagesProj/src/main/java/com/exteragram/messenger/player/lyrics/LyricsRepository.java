@@ -1,11 +1,11 @@
 /*
 
- This is the source code of exteraGram for Android.
+ This is the source code of HordaGram for Android.
 
  We do not and cannot prevent the use of our code,
  but be respectful and credit the original author.
 
- Copyright @exteraGram, 2022-2026
+ Copyright @HordaGram, 2022-2026
 
  Licensed under the GNU GPL v. 3 or later, with the additional terms
  in ADDITIONAL_TERMS.md at the root of the repository.
@@ -659,7 +659,7 @@ public final class LyricsRepository {
     static String request(HttpUrl url, String[] headers, RequestBody body, int maxAttempts) throws Exception {
         final Request.Builder builder = new Request.Builder()
                 .url(url)
-                .header("User-Agent", "exteraGram/" + BuildVars.BUILD_VERSION_STRING + " (https://github.com/exteraGram/exteraGram)")
+                .header("User-Agent", "HordaGram/" + BuildVars.BUILD_VERSION_STRING + " (https://github.com/HordaGram/HordaGram)")
                 .header("Accept", "application/json");
         for (int i = 0; headers != null && i + 1 < headers.length; i += 2) {
             builder.header(headers[i], headers[i + 1]);
