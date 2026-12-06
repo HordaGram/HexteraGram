@@ -65,16 +65,25 @@ jobs:
             echo "sdkmanager not found!" && exit 1
           fi
 
-          yes | "$CMDLINE_BIN" --sdk_root="$SDK_ROOT" --licenses > /dev/null || true
-          CMAKE_PKG=$("$CMDLINE_BIN" --sdk_root="$SDK_ROOT" --list | grep -oE 'cmake;4\.[0-9]+\.[0-9]+' | sort -V | tail -n 1)
-          echo "Installing CMake: $CMAKE_PKG"
+          (yes || true) | "$CMDLINE_BIN" --sdk_root="$SDK_ROOT" --licenses > /dev/null 2>&1 || true
 
-          "$CMDLINE_BIN" --sdk_root="$SDK_ROOT" \
+          LIST_OUT=$("$CMDLINE_BIN" --sdk_root="$SDK_ROOT" --list --channel=3)
+          CMAKE_PKG=$(echo "$LIST_OUT" | grep -oE 'cmake;4\.[0-9]+\.[0-9]+' | sort -V | tail -n 1 || true)
+          PLAT_37=$(echo "$LIST_OUT" | grep -oE 'platforms;android-37[^[:space:]]*' | sort -V | tail -n 1 || true)
+
+          echo "Available recent platforms:"
+          echo "$LIST_OUT" | grep -oE 'platforms;android-[^[:space:]]+' | sort -u | tail -n 8 || true
+          echo "Installing CMake: ${CMAKE_PKG:-none}, Platform 37: ${PLAT_37:-none}"
+
+          "$CMDLINE_BIN" --sdk_root="$SDK_ROOT" --channel=3 \
             "platform-tools" \
-            "platforms;android-37" \
+            "platforms;android-36" \
+            ${PLAT_37:+"$PLAT_37"} \
             "build-tools;36.0.0" \
             "ndk;29.0.14206865" \
             ${CMAKE_PKG:+"$CMAKE_PKG"}
+
+          (yes || true) | "$CMDLINE_BIN" --sdk_root="$SDK_ROOT" --licenses > /dev/null 2>&1 || true
 
       - name: Setup Gradle
         uses: gradle/actions/setup-gradle@v4
