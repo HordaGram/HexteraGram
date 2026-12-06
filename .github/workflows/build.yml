@@ -88,6 +88,10 @@ jobs:
           KEY_ALIAS: ${{ secrets.KEY_ALIAS }}
           KEY_PASSWORD: ${{ secrets.KEY_PASSWORD }}
         run: |
+          if [ -z "$API_ID" ] || [ -z "$API_HASH" ] || [ -z "$KEYSTORE_BASE64" ]; then
+            echo "Missing required secrets: API_ID, API_HASH, or KEYSTORE_BASE64!"
+            exit 1
+          fi
           mkdir -p TMessagesProj/config
           echo "$KEYSTORE_BASE64" | tr -d '\n\r ' | base64 -d > TMessagesProj/config/exteraGram.jks
 
@@ -125,12 +129,15 @@ jobs:
           retention-days: 14
 
       - name: Send APK or build link to Telegram
-        if: ${{ secrets.TG_BOT_TOKEN != '' && secrets.TG_CHAT_ID != '' }}
         env:
           BOT_TOKEN: ${{ secrets.TG_BOT_TOKEN }}
           CHAT_ID: ${{ secrets.TG_CHAT_ID }}
           APK_PATH: ${{ steps.find-apk.outputs.APK_PATH }}
         run: |
+          if [ -z "$BOT_TOKEN" ] || [ -z "$CHAT_ID" ]; then
+            echo "TG_BOT_TOKEN or TG_CHAT_ID not set, skipping Telegram notification."
+            exit 0
+          fi
           SIZE_BYTES=$(stat -c%s "$APK_PATH")
           RUN_URL="https://github.com/${{ github.repository }}/actions/runs/${{ github.run_id }}"
           if [ "$SIZE_BYTES" -le 50000000 ]; then
